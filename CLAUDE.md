@@ -116,3 +116,11 @@ Never push directly to `main`. Always:
 2. Commit changes
 3. Push branch: `git push -u origin <branch>`
 4. Create PR: `gh pr create`
+
+## Rules
+
+- Plan before coding
+- Use subagents
+- Verify everything
+- Learn from mistakes
+- Fix bugs autonomously
